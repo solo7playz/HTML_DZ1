@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tutorial</title>
+    <style>
+        h1 {
+            text-align: center;
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #333;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        strong {
+            font-weight: bold;
+        }
+
+        em {
+            font-style: italic;
+        }
+        p code {
+            font-family: 'Consolas', 'Monaco', monospace;
+            background-color: #e0e0e0;
+            padding: 2px 4px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        pre {
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto; 
+            margin-bottom: 20px;
+        }
+
+        pre code {
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9em;
+            display: block;
+            white-space: pre;
+            color: #333;
+        }
+
+        .tags {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        .tags a {
+            color: #007bff;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+        .tags a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>HTML Tutorial</h1>
+
+        <h2>What is HTML?</h2>
+        <p><strong>Hypertext Markup Language (HTML)</strong> is the standard markup language for creating web pages and web applications.</p>
+        <p>Web browsers receive <strong>HTML</strong> documents from a web server or from local storage and render the documents into multimedia web pages. <strong>HTML</strong> describes the structure of a web page semantically and originally included cues for the appearance of the document.</p>
+        <p><strong>HTML</strong> elements are the building blocks of <strong>HTML</strong> pages. With <strong>HTML</strong> constructs, images and other objects such as interactive forms may be embedded into the rendered page. <strong>HTML</strong> provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes and other items. <strong>HTML</strong> elements are delineated by <em>tags</em>, written using angle brackets. Tags such as <code>&lt;img /&gt;</code> and <code>&lt;input /&gt;</code> directly introduce content into the page. Other tags such as <code>&lt;p&gt;</code> surround and provide information about document text and may include other tags as sub-elements. Browsers do not display the <strong>HTML</strong> tags, but use them to interpret the content of the page.</p>
+
+        <h2>Markup</h2>
+        <p><strong>HTML</strong> markup consists of several key components, including those called <em>tags</em> (and their attributes), <em>character-based data types</em>, <em>character references</em> and <em>entity references</em>. <strong>HTML</strong> tags most commonly come in pairs like <code>&lt;h1&gt;</code> and <code>&lt;/h1&gt;</code>, although some represent empty elements and so are unpaired, for example <code>&lt;img&gt;</code>. The first tag in such a pair is the start tag, and the second is the end tag (they are also called opening tags and closing tags).</p>
+        <p>Another important component is the <strong>HTML</strong> document type declaration, which triggers standards mode rendering.</p>
+        <p>The following is an example of the classic "Hello, World!" program:</p>
+
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;This is a title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;p&gt;Hello world!&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+        <p class="tags"><strong>Tags:</strong>
+            <a href="#">CodingScripting</a>
+            <a href="#">head</a>
+            <a href="#">HTML</a>
+            <a href="#">Introduction to HTML</a>
+            <a href="#">Landing</a>
+            <a href="#">Links</a>
+            <a href="#">semantics</a>
+            <a href="#">Structure</a>
+            <a href="#">Text</a>
+        </p>
+    </div>
+</body>
+</html>
